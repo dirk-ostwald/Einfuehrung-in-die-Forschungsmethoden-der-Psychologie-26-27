@@ -15,6 +15,7 @@ Philosophie-Neurowissenschaften-Künstliche Intelligenz.
 | 3 · Psychologische Daten | [PDF](3-Psychologische-Daten/3-Psychologische-Daten.pdf) |
 | 4 · Messen und Quantifizieren | [PDF](4-Messen-und-Quantifizieren/4-Messen-und-Quantifizieren.pdf) |
 | 5 · Repräsentationalismus | [PDF](5-Repräsentationalismus/5-Repräsentationalismus.pdf) |
+| 6 · Validität | [PDF](6-Validität/6-Validität.pdf) |
 | Vorlesungsskript | [PDF](Vorlesungsskript/_book/Einfuehrung-in-die-Forschungsmethoden-der-Psychologie-2027.pdf) |
 
 Weitere Informationen zur Veranstaltung stehen auf der

@@ -1,0 +1,627 @@
+---
+fontsize: 8pt
+colorlinks: true
+linkcolor: blue
+filecolor: blue
+citecolor: blue
+urlcolor: blue
+format:
+    beamer:
+        include-in-header: "6-Header.tex"
+bibliography: 6-Referenzen.bib
+nocite: |
+  @campbell1959, @messick1993, @kane1992, @borsboom2004
+---
+
+#  {.plain}
+\center
+\vspace{3mm}
+```{r, echo = FALSE, out.width = "20%"}
+knitr::include_graphics("6-Abbildungen/pfm-6-otto.png")
+```
+
+\vspace{4mm}
+
+\Large
+\resizebox{\linewidth}{!}{Einführung in die Forschungsmethoden der Psychologie}
+\vspace{1mm}
+
+\normalsize
+BSc Philosophie-Neurowissenschaften-Künstliche Intelligenz WiSe 2026/27
+
+BSc Psychologie WiSe 2026/27
+
+\large
+\vspace{6mm}
+Prof. Dr. Dirk Ostwald
+
+# {.plain}
+\vfill
+\center
+\huge
+\textcolor{black}{(6) Validität}
+\vfill
+
+#
+\vfill
+\large
+\setstretch{2.5}
+Einordnung
+
+Kriterienvalidität
+
+Inhaltsvalidität
+
+Konstruktvalidität
+
+Argumentatorische Validität 
+
+Selbstkontrollfragen
+\vfill
+
+#
+\vfill
+\large
+\setstretch{2.5}
+**Einordnung**
+
+Kriterienvalidität
+
+Inhaltsvalidität
+
+Konstruktvalidität
+
+Argumentatorische Validität 
+
+Selbstkontrollfragen
+\vfill
+
+# Einordnung  
+\setstretch{2}
+\large
+Klassische Gütekriterien für Leistungs- und Persönlichkeitstests 
+\normalsize
+
+Objektivität
+
+* Unabhängigkeit des Testergebnisses von Durchführenden und Auswertenden
+
+Reliabilität
+
+* Replizierbarkeit des Testergebnisses
+
+Validität
+
+* Grad der Gültigkeit des Testergebnisses bezüglich des Testgegenstandes
+
+
+# Einordnung   
+\vspace{2mm}
+\center
+```{r, echo = FALSE, out.width = "40%"}
+knitr::include_graphics("6-Abbildungen/pfm-6-bdi-cover.pdf")
+```
+\vspace{1mm}
+\footnotesize
+\flushright
+@hautzinger2006
+
+# Einordnung  
+\vspace{2mm}
+\center
+```{r, echo = FALSE, out.width = "105%"}
+knitr::include_graphics("6-Abbildungen/pfm-6-bdi.pdf")
+```
+
+\footnotesize
+\flushright
+@hautzinger2006
+
+# Einordnung  
+\vspace{2mm}
+\center
+```{r, echo = FALSE, out.width = "80%"}
+knitr::include_graphics("6-Abbildungen/pfm-6-bdi-validität.pdf")
+```
+\footnotesize
+\flushright
+@hautzinger2006
+
+
+# Einordnung  
+\center
+```{r, echo = FALSE, out.width = "65%"}
+knitr::include_graphics("6-Abbildungen/pfm-6-standards.png")
+```
+
+\flushright
+\footnotesize
+\url{www.testingstandards.net}
+
+@aera2014
+
+# Einordnung  
+\setstretch{2}
+\small
+
+* Der Validitätsbegriff und seine Literatur entstammen den Humanwissenschaften.
+* Validität dient als Autoritätsgrundlage von psychosozialen Messungen.
+* Beispiele psychosozialer Messungen: Leistungs-, Persönlichkeits- und Einstellungsmessungen.
+* Der Validitätsbegriff ist der für die psychologische Anwendungsforschung relevante Begriff.
+* Die Literatur zum Validitätsbegriff ist von der messtheoretischen Literatur getrennt.
+* Der Messbegriff wird bei psychosozialen Messungen nicht formal-philosophisch
+  betrachtet.
+* Insbesondere ignoriert die Psychologie die für sie geschaffene Repräsentationstheorie.
+* Der Validitätsbegriff war und ist historischen Wandlungen unterworfen.
+* Es gibt bis heute keinen Konsens zum Validitätsbegriff des Messens.
+
+#
+\vfill
+\large
+\setstretch{2.5}
+Einordnung
+
+**Inhaltsvalidität**
+
+Kriterienvalidität
+
+Konstruktvalidität
+
+Argumentatorische Validität 
+
+Selbstkontrollfragen
+\vfill
+
+
+# Inhaltsvalidität
+\small
+Inhaltsvalidität = Angemessene und vollständige Abdeckung der Testdomäne
+
+\footnotesize
+"The problem of validity is that of whether a test really measures what it purports
+to measure, while the question of reliability is that of how accurately a test
+measures the thing which it does measure."
+
+\vspace{-1mm}
+"The evidence that a test measures a worth-while function, which statement
+includes
+in itself by implication the idea that it does not, in material part, measure minor
+or inconsequential functions, and that it does not give improper relative
+importance to the various phases of the subject named, rests in the first
+instance
+upon the opinion of those competent to judge of what the functions are that are
+measured by the various questions (…)"
+
+
+\flushright
+@kelley1927 pp. 14–30
+
+\vspace{-1mm}
+\flushleft
+\small
+Vorgehen bei der Inhaltsvalidierung
+\vspace{-1mm}
+
+* Präzisierung von Zielkonstrukt und inhaltlichen Teilbereichen
+* Zuordnung der Items zu den einzelnen Teilbereichen
+* Beurteilung der Angemessenheit und Vollständigkeit der Abdeckung durch
+  Expert:innen
+
+\vspace{-1mm}
+\flushleft
+\small
+Grundlegendes Konzept im Bereich des Educational Measurement
+\vspace{-1mm}
+
+* Inhaltsvalidität von Klausuren in Schule und Studium
+* Inhaltsvalidität von Personalauswahltests (vgl. @lawshe1975)
+
+\footnotesize
+\flushright
+@doering2023
+
+#
+\vfill
+\large
+\setstretch{2.5}
+Einordnung
+
+Inhaltsvalidität
+
+**Kriterienvalidität**
+
+Konstruktvalidität
+
+Argumentatorische Validität 
+
+Selbstkontrollfragen
+\vfill
+
+
+# Kriterienvalidität
+\vspace{2mm}
+\small
+Kriterienvalidität = Korrelation eines Testergebnisses mit einem externen quantitativen Kriterium
+\vspace{-2mm}
+
+\footnotesize
+* Voraussetzung: Ein inhaltlich geeignetes, reliables und valides externes Kriterium
+* Die entsprechenden Korrelationskoeffizienten werden auch "Validitätskoeffizienten" genannt
+
+\small
+Folgende Varianten werden nach Zeitpunkt der Erfassung des externen Kriteriums unterschieden:
+
+
+\small
+Retrospektive Validität 
+\vspace{-2mm}
+
+\footnotesize
+* Erhebung des externen Kriterienwerts vor der Erhebung des Testwerts 
+* Beispiel: Evaluation eines Schulleistungstests durch zurückliegende Schulnoten
+
+\small 
+Konkurrente Validität
+\vspace{-2mm}
+
+\footnotesize
+* Erhebung des externen Kriterienwerts parallel zur Erhebung des Testwerts 
+* Beispiel: Evaluation eines Schulleistungstests durch aktuelle Schulnoten
+
+\small
+Prognostische Validität
+\vspace{-2mm}
+
+\footnotesize
+* Erhebung des externen Kriterienwerts nach der Erhebung des Testwerts 
+* Beispiel: Evaluation eines Schulleistungstests durch zukünftige Schulnoten
+
+
+
+\footnotesize
+\flushright
+@doering2023
+
+#
+\vfill
+\large
+\setstretch{2.5}
+Einordnung
+
+Inhaltsvalidität
+
+Kriterienvalidität
+
+**Konstruktvalidität**
+
+Argumentatorische Validität 
+
+Selbstkontrollfragen
+\vfill
+
+
+# Konstruktvalidität
+\center
+```{r, echo = FALSE, out.width = "65%"}
+knitr::include_graphics("6-Abbildungen/pfm-6-cronbach-meehl.pdf")
+```
+
+\small 
+\setstretch{1.6}
+\flushleft
+Motivation 
+
+* APA Committee on Psychological Tests (1950–1954)
+* Welche Gütekriterien soll ein psychologischer Test erfüllen?
+* Zeitgenössische unbefriedigende Vielfachheit von Validitätskriterien
+* Kriterienvalidität und Inhaltsvalidität z. B. bei Persönlichkeitstests nicht
+  adäquat
+* Bis heute ist @cronbach1955 etwa 20.000-mal zitiert
+
+\footnotesize
+\flushright
+@cronbach1955
+
+# Konstruktvalidität
+\normalsize
+Definition des Konstruktbegriffs 
+\small
+\vspace{2mm}
+
+"A construct is some postulated attribute of people, assumed to be reflected in
+test performance (...).
+A construct is defined implicitly by a network of associations or propositions
+in which
+it occurs (...) Constructs may vary in nature from those very close to “pure description” (...) 
+to highly theoretical constructs involving hypothesized entities and processes (...)."
+
+\vspace{4mm}
+\normalsize
+Definition der Konstruktvalidität 
+\small
+\vspace{2mm}
+
+"Many types of evidence are relevant to construct validity, including content 
+validity, interitem correlations, intertest correlations, test-“criterion”
+correlations,
+studies of stability over time and stability under experimental intervention (...).
+Construct validity cannot generally be expressed in the form of a single simple coefficient."
+
+
+\footnotesize
+\flushright
+@cronbach1955 
+
+# Konstruktvalidität
+Beispiel einer Konstruktvalidierungsprozedur 
+\footnotesize
+\vspace{2mm}
+
+“Suppose measure X correlates .50 with Y, the amount of palmar sweating induced 
+when we tell a stu­dent that he has failed a Psychology I exam. Predictive validity 
+of X for Y is adequately described by the co­efficient, and a statement of the ex­perimental and sampling conditions. 
+If someone were to ask, “Isn't there perhaps another way to interpret this
+correlation?”
+or “What other kinds of evidence can you bring to support your interpretation?”, 
+we would hardly understand what he was ask­ing because no interpretation has been made.” 
+
+$\Rightarrow$ Kriterienvalidität erlaubt per se keine Aussagen zur Bedeutung von
+Tests
+\vspace{3mm}
+
+"These questions become relevant when the correlation is ad­vanced as evidence that 
+*test X measures anxiety proneness.* Alter­native interpretations are possible; e.g., 
+perhaps the test measures *aca­demic aspiration*, in which case we will expect
+different
+results if we in­duce palmar sweating by economic threat. It is then reasonable to 
+in­quire about other kinds of evidence."
+
+$\Rightarrow$ Konstruktvalidität wird relevant, wenn es um die Interpretation von Tests geht
+
+\footnotesize
+\flushright
+@cronbach1955 p. 283
+
+
+# Konstruktvalidität
+Beispiel einer Konstruktvalidierungsprozedur
+\footnotesize
+\vspace{2mm}
+
+"Add these facts from further stud­ies: Test X correlates .45 with fra­ternity 
+brothers' ratings on *tense­ness*. Test X correlates .55 with amount of intellectual 
+inefficiency in­duced by painful electric shock, and .68 with the Taylor Anxiety scale. 
+Mean X score decreases among four diagnosed groups in this order: anxi­ety state, 
+reactive depression, *nor­mal*, and psychopathic personality. And palmar sweat under 
+threat of failure in Psychology I correlates .60 with threat of failure in mathematics."
+
+$\Rightarrow$ Andere Maße für Angst korrelieren mit Test X (Konvergente Evidenz)
+\vspace{2mm}
+
+"Negative results eliminate competing explanations of the X score; thus, findings 
+of negligible correlations be­tween X and social class, vocational aim, and 
+value-orientation make it fairly safe to reject the suggestion that X measures 
+*academic aspira­tion.*”  
+
+$\Rightarrow$ Test X korreliert nicht mit anderen Maßen für akademischen Ehrgeiz (Divergierende Evidenz)
+
+\vspace{2mm}
+"We can have substantial con­fidence that X does measure anxiety proneness if 
+the current theory of anxiety can embrace the variates which yield positive 
+correlations, and does not predict correlations where we found none." 
+
+
+$\Rightarrow$ Die Theorie zur Angst soll das Korrelationsmuster von Test X erklären
+\vspace{2mm}
+
+\footnotesize
+\flushright
+@cronbach1955 p. 283
+  
+
+# Konstruktvalidität
+\vspace{2mm}
+Nomologisches Netzwerk als wissenschaftsphilosophische Logik der Konstruktvalidität 
+
+\footnotesize
+\hyphenpenalty=10000
+1. Scientifically speaking, to "make clear what something *is*" means to set forth 
+the laws in which it occurs. We shall refer to the interlocking system of laws which
+constitute a theory as a *nomological network* (Nomos: altgriechisch für Gesetz).
+1. The laws in a nomological network may relate (a) observable properties or
+   quantities
+to each other, (b) theoretical constructs to observables, (c) different theoretical constructs
+to one another. These "laws" may be statistical or deterministic.
+1. A necessary condition for a construct to be scientifically admissible is that
+it occur in a nomological net, at least *some* of whose laws involve observables (...).
+A long derivation may intervene between the nomologicals which implicitly define
+the
+construct and the derived nomologicals of type (a).
+1. "Learning more about" a theoretical construct is a matter of elaborating 
+the nomological network in which it occurs, or of increasing the definiteness of
+the components.
+1. An enrichment of the net such as adding a construct or a relation to theory is justified
+if it generates nomologicals that are confirmed by observation or if it reduces
+the
+number of nomologicals \mbox{required to predict the same observations.}
+1. We can say that "operations" which are qualitatively very different "overlap" or 
+"measure the same thing" if their positions in the nomological net tie them to 
+the same construct variable. 
+
+The preceding guide rules should reassure the "toughminded", who fear that allowing
+construct validation opens the door to nonconfirmable test claims. The answer 
+is that unless the network makes contact with observations, and exhibits explicit,
+public steps of inference, construct validation cannot be claimed. An admissible
+psychological construct must be behavior-relevant.
+
+\footnotesize
+\flushright
+@cronbach1955 pp. 290–291
+
+# Konstruktvalidität
+Nomologisches Netzwerk als wissenschaftsphilosophische Logik der
+Konstruktvalidität
+
+\small
+Beispiel - Nomologisches Netzwerk des organisationsbezogenen Selbstwerts
+\center
+\vspace{2mm}
+```{r, echo = FALSE, out.width = "90%"}
+knitr::include_graphics("6-Abbildungen/pfm-6-nomological-network-matsuda.pdf")
+```
+
+\vspace{-1mm}
+\flushleft
+\footnotesize
+* Hypothesen über positive Zusammenhänge mit sechs weiteren Konstrukten
+* Analysen: Korrelationen und Strukturgleichungsmodelle
+
+\vfill
+\flushright
+@matsuda2011, Abb. 1, S. 192
+
+# Konstruktvalidität
+\setstretch{1.8}
+\vspace{2mm}
+Campbell and Fiske (1959) Convergent and discriminant validation
+
+\small
+Weitere Ausarbeitung der Konstruktvalidität mit datenanalytischen Vorschlägen
+
+\normalsize
+Konvergente Validität
+
+\small
+* Konvergenz von Messungen der gleichen Eigenschaft durch verschiedene
+  Messinstrumente
+* Wenn Test X Extraversion als Selbstbericht misst, sollte Test X mit
+  Fremdeinschätzung korrelieren
+
+\normalsize
+Divergierende (diskriminante) Validität
+
+\small
+* Divergenz von Messungen von verschiedenen Eigenschaften durch ähnliche
+  Messinstrumente
+* Wenn Test X Extraversion und Test Y Dominanz misst, sollten X und Y nicht
+  stark korrelieren.
+
+$\Rightarrow$ Zusammenfassung in einer Multitrait-Multimethod-Matrix
+
+\flushright
+\footnotesize
+@campbell1959, @doering2023
+
+# Konstruktvalidität
+
+\center
+```{r, echo = FALSE, out.width = "70%"}
+knitr::include_graphics("6-Abbildungen/pfm-6-campbell-fiske.pdf")
+```
+
+\small
+$\Rightarrow$ Analyse der Korrelationsstruktur mehrerer Fragebögen für
+verschiedene Konstrukte
+
+#
+\vfill
+\large
+\setstretch{2.5}
+Einordnung
+
+Inhaltsvalidität
+
+Kriterienvalidität
+
+Konstruktvalidität
+
+**Argumentatorische Validität** 
+
+Selbstkontrollfragen
+\vfill
+
+# Argumentatorische Validität
+Messick (1993) Foundations of validity 
+
+\small
+* Verschiedene Formen von Validität als verschiedene Formen der Evidenz für einen Test.
+* Validität eines Tests als evidenzbasierte epistemische Aussage einer Wissenschaftscommunity.
+* Validierung von Tests sollte die Konsequenzen und den Gebrauch von Tests berücksichtigen.
+* Einflussreiche Validitätskonzeption im Bereich der Bildungsforschung. 
+
+\vspace{2mm}
+
+Beispiel
+
+* Wenn Schultests als Grundlage für die Beschäftigung von Lehrer:innen dienen, sollte nicht
+  nur gezeigt werden, dass sie das Wissen und die Fähigkeiten von Schüler:innen messen, sondern
+  auch, dass die auf ihnen basierenden Entscheidungen hinsichtlich der
+  Lehrkräfte die gewünschten
+  positiven Effekte haben und keine unerwarteten negativen Effekte.
+
+# Argumentatorische Validität
+Kane (1992) An argument-based approach to validity 
+
+\small
+* Testvalidierung als Argumentkonstruktion zur Verteidigung eines Tests für einen Zweck.
+* Pragmatische, kontext- und publikumsabhängige Konzeption der Validität.
+* Fokus auf der Funktion eines Tests für einen Zweck, nicht der Messung einer Eigenschaft. 
+
+AERA, APA, NCME (2014) Standards for Educational and Psychological Testing 
+
+\footnotesize
+
+"Validity refers to the degree to which evidence and theory support the 
+interpretations of test scores for proposed uses of tests. Validity is, therefore, 
+the most fundamental consideration in developing tests and evaluating tests. 
+The process of validation involves accumulating relevant evidence to provide a 
+sound scientific basis for the proposed score interpretations. It is the 
+interpretations of test scores for proposed uses that are evaluated, not the 
+test itself. When test scores are interpreted in more than one way (e.g., both to 
+describe a test taker’s current level of the attribute being measured and to 
+make a prediction about a future outcome), each intended interpretation must 
+be validated. Statements about validity should refer to particular interpretations 
+for specified uses. It is incorrect to use the unqualified phrase 
+“the validity of the test.”"
+
+\small
+$\Rightarrow$ Tests als Messinstrumente nur eine der möglichen Funktionen von Tests.
+
+
+#
+\vfill
+\large
+\setstretch{2.5}
+Einordnung
+
+Inhaltsvalidität
+
+Kriterienvalidität
+
+Konstruktvalidität
+
+Argumentatorische Validität
+
+**Selbstkontrollfragen**
+\vfill
+
+# Selbstkontrollfragen
+\footnotesize
+\setstretch{2.5}
+
+1. Nennen und erläutern Sie die klassischen Gütekriterien für Leistungs- und Persönlichkeitstests.
+1. Erläutern Sie den Begriff der Inhaltsvalidität.
+1. Erläutern Sie den Begriff der Kriterienvalidität.
+1. Erläutern Sie den Begriff des Konstrukts nach @cronbach1955.
+1. Erläutern Sie den Begriff der Konstruktvalidität nach @cronbach1955.
+1. Nennen Sie drei Schritte zur Konstruktvalidierung nach @cronbach1955.
+1. Erläutern Sie die Begriffe der konvergenten und divergierenden Validität nach @campbell1959.
+1. Erläutern Sie den Begriff der argumentatorischen Validität nach @messick1993
+   und @kane1992.
+
+# Referenzen  
+\footnotesize  
+\setstretch{1.1}
+\hyphenpenalty=10000
+\def\UrlBreaks{}
+\def\UrlBigBreaks{}
