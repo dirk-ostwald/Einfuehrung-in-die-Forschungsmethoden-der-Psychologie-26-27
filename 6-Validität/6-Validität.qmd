@@ -141,7 +141,7 @@ knitr::include_graphics("6-Abbildungen/pfm-6-standards.png")
 @aera2014
 
 # Einordnung  
-\setstretch{2}
+\setstretch{2.5}
 \small
 
 * Der Validitätsbegriff und seine Literatur entstammen den Humanwissenschaften.
@@ -149,9 +149,7 @@ knitr::include_graphics("6-Abbildungen/pfm-6-standards.png")
 * Beispiele psychosozialer Messungen: Leistungs-, Persönlichkeits- und Einstellungsmessungen.
 * Der Validitätsbegriff ist der für die psychologische Anwendungsforschung relevante Begriff.
 * Die Literatur zum Validitätsbegriff ist von der messtheoretischen Literatur getrennt.
-* Der Messbegriff wird bei psychosozialen Messungen nicht formal-philosophisch
-  betrachtet.
-* Insbesondere ignoriert die Psychologie die für sie geschaffene Repräsentationstheorie.
+* Der Messbegriff wird bei psychosozialen Messungen nicht formal betrachtet.
 * Der Validitätsbegriff war und ist historischen Wandlungen unterworfen.
 * Es gibt bis heute keinen Konsens zum Validitätsbegriff des Messens.
 
