@@ -1,0 +1,95 @@
+---
+fontsize: 8pt
+format:
+  beamer:
+    include-in-header:
+      - ../5-Header.tex
+      - text: |
+          \setbeamercolor{normal text}{fg=black,bg=white}
+          \setbeamercolor{structure}{fg=black}
+          \setbeamercolor{frametitle}{fg=black}
+          \hypersetup{colorlinks=true,allcolors=black}
+---
+
+# Repräsentationstheorie
+Bedeutsamkeit von Aussagen
+\footnotesize
+
+* \setlength{\itemsep}{4mm}
+  $\mathcal{M}$ sei ein qualitatives Relationssystem und $\mathcal{N}$ sei ein
+  numerisches Relationssystem. Dann heißt eine Aussage bezüglich
+  $\mathcal{M}$ und $\mathcal{N}$ *bedeutsam*, wenn ihr Wahrheitsgehalt
+  unverändert bleibt, wenn eine beliebige Skala $(\mathcal{M},\mathcal{N},f)$
+  durch eine andere Skala $(\mathcal{M},\mathcal{N},g)$ ersetzt wird.
+
+* Mithilfe der Theorie der Skalenarten kann der Begriff der Bedeutsamkeit
+  mithilfe des Begriffs der *zulässigen Skalentransformationen* präzisiert
+  werden. Der Wahrheitsgehalt einer bedeutsamen Aussage bleibt unter allen
+  zulässigen Skalentransformationen unverändert.
+
+* Die folgenden Beispiele verdeutlichen, warum Aussagen über Verhältnisse von
+  Messwerten bei einer *Verhältnisskala* bedeutsam sind, bei einer
+  *Intervallskala* jedoch im Allgemeinen nicht.
+
+* Einen speziellen Fall bilden Aussagen über aus den Messwerten berechnete
+  Statistiken. Im Folgenden betrachten wir deshalb die *Bedeutsamkeit einer
+  Statistik* am Beispiel des Mittelwerts.
+
+* Der Begriff der Bedeutsamkeit wird manchmal herangezogen, um zu
+  argumentieren, dass bestimmte Datenanalysen bei bestimmten Daten „erlaubt“
+  und andere „nicht erlaubt“ sind. Diesen präskriptiven Anspruch werden wir
+  in der Zusammenfassung und Diskussion näher beleuchten und kritisch
+  diskutieren.
+
+# Repräsentationstheorie
+\vspace{2mm}
+Bedeutsamkeit von Aussagen
+\footnotesize
+\setstretch{1.15}
+
+*Beispiel (1): Bedeutsame Aussagen beim Messen der Masse von Objekten*
+
+Die Aussage „Objekt $m$ ist doppelt so schwer wie Objekt $n$“ ist im Sinne der
+Repräsentationstheorie bedeutsam, da unabhängig davon, ob in Gramm, Kilogramm
+($1\,\mathrm{kg} = 1000\,\mathrm{g}$) oder angloamerikanischen Pfund
+($1\,\mathrm{lb} \approx 0.4536\,\mathrm{kg}$) gemessen wird, die Aussage wahr
+bleibt. Seien zum Beispiel den Objekten $m$ und $n$ durch die Gramm-Skala die
+Gewichte $400\,\mathrm{g}$ und $200\,\mathrm{g}$ zugeordnet. Dann gilt
+(Pfundwerte gerundet):
+
+\begin{equation}
+\frac{\text{Gewicht von }m}{\text{Gewicht von }n} = 2
+\;\rightarrow\;
+\frac{400\,\mathrm{g}}{200\,\mathrm{g}} = 2
+\;\rightarrow\;
+\frac{0.4\,\mathrm{kg}}{0.2\,\mathrm{kg}} = 2
+\;\rightarrow\;
+\frac{0.88\,\mathrm{lb}}{0.44\,\mathrm{lb}} = 2.
+\end{equation}
+
+Die Messung der Masse veranschaulicht damit die *Verhältnisskala*.
+
+\vspace{1mm}
+
+*Beispiel (2): Nicht bedeutsame Aussagen beim Messen der Temperatur von Objekten*
+
+Die Aussage „Objekt $m$ ist doppelt so warm wie Objekt $n$“ ist im Sinne der
+Repräsentationstheorie nicht bedeutsam, da abhängig davon, ob in Grad Celsius
+($T_{\mathrm{C}}$), Fahrenheit ($T_{\mathrm{F}} = \frac{9}{5}T_{\mathrm{C}} +
+32$) oder Kelvin ($T_{\mathrm{K}} = T_{\mathrm{C}} + 273.15$) gemessen wird,
+die Aussage falsch wird. Seien zum Beispiel den Objekten $m$ und $n$ durch die
+Celsius-Skala die Temperaturen $40\,{}^{\circ}\mathrm{C}$ und
+$20\,{}^{\circ}\mathrm{C}$ zugeordnet. Dann gilt:
+
+\begin{equation}
+\frac{\text{Temperatur von }m}{\text{Temperatur von }n} = 2
+\;\rightarrow\;
+\frac{40\,{}^{\circ}\mathrm{C}}{20\,{}^{\circ}\mathrm{C}} = 2
+\;\rightarrow\;
+\frac{104\,{}^{\circ}\mathrm{F}}{68\,{}^{\circ}\mathrm{F}} \approx 1.53 \neq 2
+\;\rightarrow\;
+\frac{313.15\,\mathrm{K}}{293.15\,\mathrm{K}} \approx 1.07 \neq 2.
+\end{equation}
+
+Die Temperaturmessung in Grad Celsius veranschaulicht damit die
+*Intervallskala*, bei der Verhältnisse der Messwerte keine Bedeutung haben.
