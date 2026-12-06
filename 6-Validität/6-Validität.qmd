@@ -45,16 +45,18 @@ Prof. Dr. Dirk Ostwald
 #
 \vfill
 \large
-\setstretch{2.5}
+\setstretch{2.1}
 Einordnung
-
-Kriterienvalidität
 
 Inhaltsvalidität
 
+Kriterienvalidität
+
 Konstruktvalidität
 
-Argumentatorische Validität 
+Argumentatorische Validität
+
+Kausale Validität
 
 Selbstkontrollfragen
 \vfill
@@ -62,16 +64,18 @@ Selbstkontrollfragen
 #
 \vfill
 \large
-\setstretch{2.5}
+\setstretch{2.1}
 **Einordnung**
-
-Kriterienvalidität
 
 Inhaltsvalidität
 
+Kriterienvalidität
+
 Konstruktvalidität
 
-Argumentatorische Validität 
+Argumentatorische Validität
+
+Kausale Validität
 
 Selbstkontrollfragen
 \vfill
@@ -156,7 +160,7 @@ knitr::include_graphics("6-Abbildungen/pfm-6-standards.png")
 #
 \vfill
 \large
-\setstretch{2.5}
+\setstretch{2.1}
 Einordnung
 
 **Inhaltsvalidität**
@@ -165,7 +169,9 @@ Kriterienvalidität
 
 Konstruktvalidität
 
-Argumentatorische Validität 
+Argumentatorische Validität
+
+Kausale Validität
 
 Selbstkontrollfragen
 \vfill
@@ -221,7 +227,7 @@ Grundlegendes Konzept im Bereich des Educational Measurement
 #
 \vfill
 \large
-\setstretch{2.5}
+\setstretch{2.1}
 Einordnung
 
 Inhaltsvalidität
@@ -230,7 +236,9 @@ Inhaltsvalidität
 
 Konstruktvalidität
 
-Argumentatorische Validität 
+Argumentatorische Validität
+
+Kausale Validität
 
 Selbstkontrollfragen
 \vfill
@@ -283,7 +291,7 @@ Prognostische Validität
 #
 \vfill
 \large
-\setstretch{2.5}
+\setstretch{2.1}
 Einordnung
 
 Inhaltsvalidität
@@ -292,7 +300,9 @@ Kriterienvalidität
 
 **Konstruktvalidität**
 
-Argumentatorische Validität 
+Argumentatorische Validität
+
+Kausale Validität
 
 Selbstkontrollfragen
 \vfill
@@ -524,7 +534,7 @@ verschiedene Konstrukte
 #
 \vfill
 \large
-\setstretch{2.5}
+\setstretch{2.1}
 Einordnung
 
 Inhaltsvalidität
@@ -533,7 +543,9 @@ Kriterienvalidität
 
 Konstruktvalidität
 
-**Argumentatorische Validität** 
+**Argumentatorische Validität**
+
+Kausale Validität
 
 Selbstkontrollfragen
 \vfill
@@ -589,7 +601,7 @@ $\Rightarrow$ Tests als Messinstrumente nur eine der möglichen Funktionen von T
 #
 \vfill
 \large
-\setstretch{2.5}
+\setstretch{2.1}
 Einordnung
 
 Inhaltsvalidität
@@ -600,22 +612,164 @@ Konstruktvalidität
 
 Argumentatorische Validität
 
+**Kausale Validität**
+
+Selbstkontrollfragen
+\vfill
+
+# Kausale Validität
+@maraun2012 Validity and Measurement
+
+\small
+\setstretch{1.5}
+Diskussion des Validitätsbegriffs im 21. Jahrhundert
+
+[Measurement: Interdisciplinary Research and Perspectives, 10(1–2), 2012](https://www.tandfonline.com/toc/hmes20/10/1-2?nav=tocList)
+
+Marauns Kritik am Konstruktbegriff nach @cronbach1955
+
+* Der Begriff des Konstrukts vermischt Konzept und Referent.
+* Ein *Konzept* ist ein Sprachelement, das zur Artikulation einer Theorie dient.
+* Ein *Referent* ist eine potenziell real existierende, kausal wirksame Entität.
+
+Bedeutung von Konzepten und Messpraktiken
+
+* Intersubjektive sprachliche Gebrauchsregeln legen die Bedeutung von Konzepten
+  fest.
+* Eine kleine Untermenge von Konzepten ist in normative Messpraktiken
+  eingebettet.
+* Konzepte wie Masse, Länge und Geschwindigkeit sind von ihren Messpraktiken
+  nicht trennbar.
+
+# Kausale Validität
+Begriffsdefinition, empirische Untersuchung und Messung
+
+\footnotesize
+"In biology, chemistry, physics, etc., there is the careful separation of
+definition (of concept) and scientific, empirical investigation (of extant
+referents of concepts) and of the taking of measurements (in accordance with
+rules that must be learned by all natural scientists) and the employment of
+these measurements to investigate the objects and entities measured.
+
+In psychology, on the other hand, there is a raging metaphysics under which are
+generated incoherences of the following sort: (a) science is the proper tool to
+both resolve issues of meaning and reveal the nature of the world; (b) a
+putative measurement instrument (a test) measures the cause of variation in the
+scores it assigns to respondents on the basis of their behavior; (c) from (b),
+because test behavior is always caused, a putative measurement instrument (a
+test) always measures something; (d) the something the instrument measures is
+unknown (it is as if the instrument were a net thrown into the sea of
+psychological unobservables, the task being to make guesses as to the nature of
+the catch it yields); (e) from (b), measurement is a matter of detection, and
+measurement instruments are detectors (they pick up on the action of extant,
+unobservable causal entities); (f) measurement cases are empirical cases; (g)
+psychological concepts such as intelligence, dominance, happiness, etc., can be
+freely paired with a test and some psychometrics to yield measurement (of the
+phenomena that they denote)."
+
+\flushright
+@maraun2012 p. 82
+
+\flushleft
+\vspace{1mm}
+Bemerkung
+
+* Bei @maraun2012 fehlen die historische und die quantentheoretische
+  Perspektive.
+
+# Kausale Validität
+@borsboom2004 The concept of validity
+
+\small
+Ein Test ist ein valides Messinstrument einer Eigenschaft, wenn
+
+(a) die Eigenschaft existiert und
+(b) Variabilität der Eigenschaft Variabilität der Testergebnisse verursacht.
+
+Fokus auf den Prozessen, die eine Eigenschaft in Testresultaten abbilden
+
+* Korrelationsmuster zwischen Eigenschaften allein genügen nicht.
+* Detaillierte kognitiv-behaviorale Theorien sollen den Messprozess erklären.
+
+Historischer Wandel des Validitätsbegriffs
+
+* Realismus: Ein valider Test misst, was er zu messen vorgibt.
+* Logischer Empirismus: Operationalistische Konstruktvalidität
+* Pragmatismus: Adäquatheit eines Tests für einen sozialen Zweck
+* Prozessmodellbasierter Realismus
+
+\footnotesize
+Bemerkung
+
+* Die vorausgesetzte Existenz der Eigenschaft erhebt einen hohen
+  metaphysischen Anspruch.
+
+# Kausale Validität
+Metaphysische Voraussetzungen
+
+\footnotesize
+"The philosophical assumptions involved in the present conception are strong —
+stronger, perhaps, than in any previous discussion of validity. Therefore, it
+may be argued that by invoking realism about psychological attributes and
+causal relations, we are engaging in metaphysical speculation. We concede this
+point, but it does not bother us. We think that the very idea that metaphysics
+and science are necessarily opposed is a relic that stems from logical
+positivism; in fact, we think that science is the best way of doing metaphysics
+we know. To the hard-boiled empiricist, we reply that it is naive to think that
+any scientific theory can get off the ground without introducing an ontological
+picture of how the world works, which will always contain metaphysical
+ingredients. Given that this is the case, the metaphysics better be good."
+
+\flushright
+@borsboom2004 p. 1069
+
+\flushleft
+\vspace{3mm}
+\footnotesize
+Bemerkungen
+
+* Wissenschaftliche Theorien mit latenten Konstrukten beinhalten immer
+  metaphysische Annahmen.
+* Der Glaube an die Realität dieser Konstrukte ist letztlich Privatsache.
+
+#
+\vfill
+\large
+\setstretch{2.1}
+Einordnung
+
+Inhaltsvalidität
+
+Kriterienvalidität
+
+Konstruktvalidität
+
+Argumentatorische Validität
+
+Kausale Validität
+
 **Selbstkontrollfragen**
 \vfill
 
 # Selbstkontrollfragen
 \footnotesize
-\setstretch{2.5}
+\setstretch{1.8}
 
-1. Nennen und erläutern Sie die klassischen Gütekriterien für Leistungs- und Persönlichkeitstests.
+1. Nennen und erläutern Sie die klassischen Gütekriterien für Leistungs- und
+   Persönlichkeitstests.
 1. Erläutern Sie den Begriff der Inhaltsvalidität.
 1. Erläutern Sie den Begriff der Kriterienvalidität.
 1. Erläutern Sie den Begriff des Konstrukts nach @cronbach1955.
 1. Erläutern Sie den Begriff der Konstruktvalidität nach @cronbach1955.
 1. Nennen Sie drei Schritte zur Konstruktvalidierung nach @cronbach1955.
-1. Erläutern Sie die Begriffe der konvergenten und divergierenden Validität nach @campbell1959.
+1. Erläutern Sie die Begriffe der konvergenten und divergierenden Validität
+   nach @campbell1959.
 1. Erläutern Sie den Begriff der argumentatorischen Validität nach @messick1993
    und @kane1992.
+1. Erläutern Sie die Unterscheidung zwischen Konzept und Referent
+   nach @maraun2012.
+1. Erläutern Sie den Begriff der kausalen Validität nach @borsboom2004.
+1. Erläutern Sie die metaphysischen Annahmen der kausalen Validitätskonzeption.
 
 # Referenzen  
 \footnotesize  
