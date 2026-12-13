@@ -16,6 +16,8 @@ Philosophie-Neurowissenschaften-Künstliche Intelligenz.
 | 4 · Messen und Quantifizieren | [PDF](4-Messen-und-Quantifizieren/4-Messen-und-Quantifizieren.pdf) |
 | 5 · Repräsentationalismus | [PDF](5-Repräsentationalismus/5-Repräsentationalismus.pdf) |
 | 6 · Validität | [PDF](6-Validität/6-Validität.pdf) |
+| 7 · Modellbasierter Realismus | [PDF](7-Modellbasierter-Realismus/7-Modellbasierter-Realismus.pdf) |
+| 8 · Grundlagen des Studiendesigns | [PDF](8-Grundlagen-des-Studiendesigns/8-Grundlagen-des-Studiendesigns.pdf) |
 | Vorlesungsskript | [PDF](Vorlesungsskript/_book/Einfuehrung-in-die-Forschungsmethoden-der-Psychologie-2027.pdf) |
 
 Weitere Informationen zur Veranstaltung stehen auf der
