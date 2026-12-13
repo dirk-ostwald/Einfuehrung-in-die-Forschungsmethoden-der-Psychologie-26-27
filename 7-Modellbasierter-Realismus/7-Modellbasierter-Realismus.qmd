@@ -1,0 +1,422 @@
+---
+fontsize: 8pt
+colorlinks: true
+linkcolor: blue
+filecolor: blue
+citecolor: blue
+urlcolor: blue
+format:
+    beamer:
+        include-in-header: "7-Header.tex"
+bibliography: 7-Referenzen.bib
+---
+
+#  {.plain}
+\center
+\vspace{3mm}
+```{r, echo = FALSE, out.width = "20%"}
+knitr::include_graphics("7-Abbildungen/pfm-7-otto.png")
+```
+
+\vspace{4mm}
+
+\Large
+\resizebox{\linewidth}{!}{Einführung in die Forschungsmethoden der Psychologie}
+\vspace{1mm}
+
+\normalsize
+BSc Philosophie-Neurowissenschaften-Künstliche Intelligenz WiSe 2026/27
+
+BSc Psychologie WiSe 2026/27
+
+\large
+\vspace{6mm}
+Prof. Dr. Dirk Ostwald
+
+# {.plain}
+\vfill
+\center
+\huge
+\textcolor{black}{(7) Modellbasierter Realismus}
+\vfill
+
+#
+\vfill
+\large
+\setstretch{3.3}
+Ausgangslage
+
+Perspektivismus
+
+Modellbasierter Realismus
+
+Selbstkontrollfragen
+\vfill
+
+#
+\vfill
+\large
+\setstretch{3.3}
+**Ausgangslage**
+
+Perspektivismus
+
+Modellbasierter Realismus
+
+Selbstkontrollfragen
+\vfill
+
+# Ausgangslage
+\vspace{2mm}
+Messtheoretische Konzeptionen
+```{r, echo = FALSE, out.width = "75%", fig.align = "center"}
+knitr::include_graphics("7-Abbildungen/pfm-7-messtheorie-zusammenfassung.pdf")
+```
+\footnotesize
+\flushright
+@tal2020
+
+# Ausgangslage
+\vfill
+Das naturwissenschaftlich-datenanalytische Grundmodell
+\vspace{2mm}
+```{r, echo = FALSE, out.width = "90%"}
+knitr::include_graphics("7-Abbildungen/pfm-7-wissenschaft.pdf")
+```
+\vfill
+
+# Ausgangslage
+\vfill
+Philosophie der frequentistischen Inferenz
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("7-Abbildungen/pfm-7-frequentistische-inferenz.pdf")
+```
+\footnotesize
+\flushright
+Siehe @romeijn2025 für eine Einführung
+\vfill
+
+# Ausgangslage
+\vfill
+Philosophie der Bayesianischen Inferenz
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("7-Abbildungen/pfm-7-bayesianische-inferenz.pdf")
+```
+\footnotesize
+\flushright
+Siehe @romeijn2025 für eine Einführung
+\vfill
+
+# Ausgangslage
+\setstretch{1.8}
+
+**Modellbasierter Realismus** als zeitgenössische Wissenschaftsphilosophie
+
+Eher deskriptiver, weniger normativer Anspruch
+
+* Was machen Wissenschaftler:innen heute?
+* Was wird als sinnvoll angesehen?
+
+Wie können messtheoretische und datenanalytische Einsichten kombiniert werden?
+
+Wie können Annahmen datenanalytischer Modelle gerechtfertigt werden?
+
+#
+\vfill
+\large
+\setstretch{3.3}
+Ausgangslage
+
+**Perspektivismus**
+
+Modellbasierter Realismus
+
+Selbstkontrollfragen
+\vfill
+
+# Perspektivismus
+\vfill
+Die sechs Blinden und der Elefant
+```{r, echo = FALSE, out.width = "88%", fig.align = "center"}
+knitr::include_graphics("7-Abbildungen/pfm-7-sechs-blinde-und-elefant.jpg")
+```
+\small
+Für den Mann am Rüssel gleicht der Elefant einer Schlange, für den am Bein
+einem Baum.
+
+\footnotesize
+\flushright
+Eine frühe Fassung findet sich im
+[Udāna VI, 4](https://ancient-buddhist-texts.net/Texts-and-Translations/Udana/6-Jaccandhavaggo-04.htm)
+des buddhistischen Pāli-Kanons.
+
+Von sechs Männern erzählt John Godfrey Saxe in
+[*The Blind Men and the Elephant*](https://en.wikisource.org/wiki/The_Poems_of_John_Godfrey_Saxe/The_Blind_Men_and_the_Elephant).
+
+Abbildung aus
+[Stebbins und Coolidge (1909, S. 89)](https://commons.wikimedia.org/wiki/File:Blind_men_and_elephant3.jpg)
+(Public Domain in den USA)
+\vfill
+
+# Perspektivismus
+\setstretch{1.7}
+
+Grundzüge des Perspektivismus
+\small
+
+* Es gibt keinen „Blick von nirgendwo“.
+* Jegliches Wissen beruht auf Modellen, Instrumenten, Klassifikationen und
+  Wertannahmen.
+* Diese alle spiegeln menschliche oder gemeinschaftliche Perspektiven wider.
+* Wissenschaft ist dennoch nicht einfach subjektiv.
+* Perspektiven können begrenzbar, verbesserbar, korrigierbar und intersubjektiv
+  vergleichbar sein.
+* Wissenschaftliche Repräsentationen (z. B. Modelle) sind partiell,
+  idealisierend und stilisiert.
+* Wissenschaftliche Repräsentationen sind keine vollständig wörtlichen
+  Abbildungen der Realität.
+* Zusammengefasst ist wissenschaftliches Wissen „situiert, aber nicht beliebig“.
+
+Grundlegende Referenzen des Perspektivismus
+
+* @giere2006 Scientific Perspectivism
+* @massimi2022 Perspectival Realism
+
+# Perspektivismus
+\small
+Perspektivismus und Modelle
+
+\footnotesize
+* Ein zentraler Leitsatz bei Giere lautet: „Modelle sind Perspektiven.“
+* Modelle stellen ausgewählte Aspekte eines Systems dar.
+* Ein Modell kann in manchen Hinsichten zutreffend, in anderen unzutreffend
+  sein.
+* Wissenschaftler:innen nutzen Modelle als Werkzeuge zum Verständnis von
+  Phänomenen.
+* Wissenschaftler:innen nutzen Modelle nicht als Versuche, die Welt exakt
+  abzubilden.
+* "All models are wrong, but some are useful" [@box1987].
+
+\small
+Objektivität im Perspektivismus
+
+\footnotesize
+
+* Objektivität besteht nicht in Neutralität oder absoluter Wahrheit.
+* Objektivität bedeutet „kommunikative Intersubjektivität“.
+
+Kommunikative Intersubjektivität ermöglicht
+
+* den Vergleich mehrerer Perspektiven,
+* das Erkennen der Grenzen jeder einzelnen Perspektive,
+* Transparenz der Werte und Annahmen, die in Perspektiven eingehen.
+
+Wissenschaft kann also objektiv sein, ohne Absolutheitsansprüche zu erheben.
+
+\small
+$\Rightarrow$ Grundvoraussetzung dafür ist offene, transparente Wissenschaft.
+
+# Perspektivismus
+
+\small
+Perspektivismus und wissenschaftlicher Fortschritt
+\footnotesize
+\vspace{-2mm}
+
+* Wie kann es Fortschritt geben, wenn alles Wissen perspektivisch ist?
+\vspace{-1mm}
+
+Perspektivisten argumentieren, dass Wissenschaft Fortschritt erzielt durch:
+\vspace{-2mm}
+
+* die Entwicklung neuer Perspektiven, die Probleme lösen können, an denen
+  frühere gescheitert sind,
+* die Verfeinerung bestehender Modelle,
+* eine stärkere Koordination zwischen unterschiedlichen Methoden, Modellen und
+  Disziplinen,
+* die Erweiterung des Spektrums von Phänomenen, die zuverlässig erklärt und
+  vorhergesagt werden können.
+* Fortschritt als Zunahme epistemischer Leistungsfähigkeit, nicht Konvergenz auf
+  absolute Wahrheit.
+
+\small
+Perspektivaler Pluralismus
+\vspace{-2mm}
+
+\footnotesize
+* Verschiedene Modelle desselben Systems können gleichzeitig nützlich und
+  legitim sein.
+
+\vspace{-1mm}
+Beispiele
+\vspace{-2mm}
+
+* Wellen- und Teilchenmodelle in der Quantenphysik.
+* Konkurrierende Klimamodelle, die verschiedene Teilsysteme betonen.
+* Evolutionäre Erklärungen auf genetischer versus populationsbiologischer Ebene.
+* Klassische Testtheorie, Faktorenanalyse, Item-Response-Theorie für
+  Fragebogendaten.
+* Komputationale (z. B. Active Inference) und implementationale (z. B. neuronale
+  Netze) Modelle des Gehirns.
+
+Perspektivaler Pluralismus ist strukturiert, nicht beliebig
+\vspace{-2mm}
+
+* Perspektiven müssen empirisch abgesichert und zweckangemessen sein.
+
+# Perspektivismus
+
+\small
+"What Are Statistical Assumptions About? An Answer From Perspectivism"
+[@zhao2025]
+
+\footnotesize
+
+"This article presents a perspectivist framework for understanding and
+evaluating statistical assumptions. Drawing on the thesis of perspectivism from
+the philosophy of science, this framework treats statistical assumptions not as
+empirical hypotheses that are descriptively accurate or inaccurate about the
+world but as prescribing a particular perspective from which statistical
+knowledge is generated. What this means is that we ought not judge statistical
+models solely by how closely they correspond with the world as we independently
+understand it, but by whether they paint a picture of the world that is
+epistemically significant."
+
+Bemerkungen
+
+* Es macht keinen Sinn, zu versuchen, Normalverteilungsannahmen in der Statistik
+  zu testen.
+* Ob Modell-Daten-Diskrepanzen letztlich eine Normalverteilung haben, wird
+  unbekannt bleiben.
+* Zur Modellverbesserung macht es Sinn, residuelle Variabilität zu analysieren.
+* Letztlich geben normalverteilungsbasierte Modelle eine Perspektive (unter
+  vielen) auf Daten.
+
+#
+\vfill
+\large
+\setstretch{3.3}
+Ausgangslage
+
+Perspektivismus
+
+**Modellbasierter Realismus**
+
+Selbstkontrollfragen
+\vfill
+
+# Modellbasierter Realismus
+\setstretch{1.7}
+
+Grundzüge eines modellbasierten Realismus
+\small
+
+* Zumindest einige Eigenschaften existieren unabhängig von unseren Modellen.
+* Welche Werte wir diesen Eigenschaften zuschreiben, hängt von unseren
+  Modellen ab.
+* Die Annahme, dass eine Eigenschaft quantitativ strukturiert ist, müssen wir
+  begründen.
+* Theorien und wissenschaftliche Konventionen prägen, was und wie wir messen.
+* Wir legen unsere Annahmen über den Zusammenhang zwischen Daten und
+  Eigenschaft offen.
+* Wir prüfen diese Annahmen.
+* Schätzungen können Entscheidungen unterstützen und zur Prüfung von Modellen
+  beitragen.
+* Der praktische Nutzen einer Schätzung allein belegt noch nicht ihre
+  Aussagekraft.
+
+\normalsize
+Schätzung des wahren Fähigkeitswerts
+\small
+
+* Der wahre Fähigkeitswert $\theta$ einer Person ist ein Parameter des
+  probabilistischen Modells $p(y\mid\theta)$.
+* Den unbekannten Parameter $\theta$ schätzen wir anhand der Antworten $y$
+  durch $\hat{\theta}(y)$.
+
+„All models are wrong, but some are useful“ [vgl. @box1987].
+
+# Modellbasierter Realismus
+\vfill
+Wie schätzen wir den wahren Fähigkeitswert einer Person?
+```{r, echo = FALSE, out.width = "70%", fig.align = "center"}
+knitr::include_graphics("7-Abbildungen/pfm-7-modellbasierter-realismus.png")
+```
+\begin{flushright}
+\footnotesize
+Abbildung aus
+\href{https://link.springer.com/chapter/10.1007/978-3-031-22448-5_4\#Fig7}%
+{Mari, Wilson und Maul (2023, S. 114, Abb. 4.7)}
+(\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0})
+\end{flushright}
+
+\small
+Eine Person löst acht von elf Aufgaben. Im probabilistischen Modell entspricht
+ihr wahrer Fähigkeitswert $\theta$ der Wahrscheinlichkeit, eine Aufgabe zu lösen.
+Wir nehmen an, dass diese Wahrscheinlichkeit für alle Aufgaben gleich ist und
+die Antworten bei gegebenem $\theta$ unabhängig sind.
+
+* Relative Häufigkeit $\hat{\theta}_1(y) = 8/11 \approx 0{,}73$
+* Posteriorer Erwartungswert $\hat{\theta}_2(y) = 12/21 \approx 0{,}57$
+  (mit $\mathrm{Beta}(4,6)$-Prior)
+\vfill
+
+# Modellbasierter Realismus
+
+Zusammenfassung
+
+\footnotesize
+"In summary, a model-based realist perspective on measurement at the same time
+maintains something of each of the previous positions but rejects their most
+radical aspects:
+
+* It accepts from realism the position that some properties do exist in the
+  world, and are not just human constructs, but rejects the metaphysical claim
+  that values of properties exist independently of our models.
+
+* It accepts from non-realist empiricism (positivism, operationalism,
+  representationalism) that empirical data can provide the evidential foundation
+  for knowledge, but rejects the foundationalist claim that generic observation
+  can have such a role, which is instead vested only in the empirical component
+  of measurement systems, which are specifically designed for this purpose;
+  moreover, it accepts that such evidence is always revisable.
+
+* It accepts from pragmatism (and relativism) that measurement is a
+  designed-on-purpose process and that models in measurement are unavoidable,
+  but rejects the possible conclusion that “anything goes” and that the quality
+  of measurement results can be evaluated only a posteriori, in terms of the
+  effectiveness of their application."
+
+\flushright
+Aus @mari2021, Measurement across the Sciences, Kapitel 4
+
+Siehe auch @tal2020 und
+[Measurement at the Crossroads 2020–2022: Measuring and Modeling](https://convegni.unicatt.it/mac-home)
+
+#
+\vfill
+\large
+\setstretch{3.3}
+Ausgangslage
+
+Perspektivismus
+
+Modellbasierter Realismus
+
+**Selbstkontrollfragen**
+\vfill
+
+# Selbstkontrollfragen
+\footnotesize
+\setstretch{3.3}
+
+1. Erläutern Sie die Grundzüge des wissenschaftlichen Perspektivismus.
+1. Erläutern Sie die Grundzüge des modellbasierten Realismus.
+
+# Referenzen
+\footnotesize
+\setstretch{1.2}
+\RaggedRight
+\hyphenpenalty=10000
+\let\ReferenceURL\url
+\def\url{\unskip\newline\ReferenceURL}

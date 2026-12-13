@@ -1,0 +1,826 @@
+---
+fontsize: 8pt
+colorlinks: true
+linkcolor: blue
+filecolor: blue
+citecolor: blue
+urlcolor: blue
+format:
+    beamer:
+        include-in-header: "8-Header.tex"
+bibliography: 8-Referenzen.bib
+---
+
+#  {.plain}
+\center
+\vspace{3mm}
+```{r, echo = FALSE, out.width = "20%"}
+knitr::include_graphics("8-Abbildungen/pfm-8-otto.png")
+```
+
+\vspace{4mm}
+
+\Large
+\resizebox{\linewidth}{!}{Einführung in die Forschungsmethoden der Psychologie}
+\vspace{1mm}
+
+\normalsize
+BSc Philosophie-Neurowissenschaften-Künstliche Intelligenz WiSe 2026/27
+
+BSc Psychologie WiSe 2026/27
+
+\large
+\vspace{6mm}
+Prof. Dr. Dirk Ostwald
+
+#  {.plain}
+\vfill
+\center
+\huge
+\textcolor{black}{(8) Grundlagen des Studiendesigns}
+\vfill
+
+#
+\vfill
+\setstretch{2.7}
+\large
+Grundbegriffe
+
+Datenvariabilität
+
+Gütekriterien
+
+Kausalität
+
+Selbstkontrollfragen
+
+\vfill
+
+#
+\vfill
+\setstretch{2.7}
+\large
+**Grundbegriffe**
+
+Datenvariabilität
+
+Gütekriterien
+
+Kausalität
+
+Selbstkontrollfragen
+
+\vfill
+
+# Grundbegriffe
+
+\vfill
+```{r, echo = FALSE, out.width = "85%", fig.align = "center"}
+knitr::include_graphics("8-Abbildungen/pfm-8-wissenschaft-prozess.pdf")
+```
+\vfill
+
+# Grundbegriffe
+
+Vielfalt wissenschaftlicher Studien
+\vspace{2mm}
+
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{l|l} 
+Klassifikationskriterium
+& Studientypen
+\\\hline\hline
+Wissenschaftstheoretischer Ansatz  
+& Quantitative, qualitative und Mixed-Methods-Studien
+\\\hline
+Erkenntnisziel der Studie  
+& Grundlagen- und Anwendungsstudien \\ 
+\hline
+Gegenstand der Studie 
+& Empirische Studien, Methodenstudien, Theoriestudien \\
+\hline
+Datengrundlage &
+Primäranalyse, Sekundäranalyse, Metaanalyse \\
+\hline
+Erkenntnisinteresse &
+Explorative, deskriptive, explanative Studien \\
+\hline
+Studiendesign &
+Experimentelle, quasi-experimentelle, nicht-experimentelle Studien \\
+\hline
+Untersuchungsort &
+Labor- und Feldstudien \\
+\hline
+Datenerhebungsform & 
+Querschnitts- und Längsschnittstudien \\
+\hline
+Anzahl experimenteller Einheiten &
+Einzelfallstudien, Stichprobenstudien, Vollerhebungen
+\end{tabular}
+
+\flushright
+\footnotesize
+nach @doering2023, Kapitel 7
+\vfill
+
+
+# Grundbegriffe
+Empirische Studie (Definition)
+
+\small
+Eine *empirische Studie* ist gekennzeichnet durch systematische Datenerhebung 
+und Datenanalyse und dient der vorläufigen Beantwortung inhaltlicher Forschungsfragen. 
+Im Rahmen quantitativer empirischer Studien werden üblicherweise Aspekte der
+Wirklichkeit variiert, in einem System also aktiv interveniert, und es werden Aspekte
+der Wirklichkeit quantitativ erfasst, also Werte von *Variablen* gemessen.
+
+\normalsize 
+Studiendesign (Definition)
+
+\small
+Unter einem Studiendesign versteht man ein standardisiertes, routinemäßig
+anwendbares Strukturschema, das dem Aufbau, der Kontrolle und der methodologischen
+Bewertung einer empirischen Untersuchung von unabhängigen und abhängigen Variablen
+sachlogisch zugrunde liegt.
+
+\vspace{1mm}
+\flushright
+nach @reiss2012
+\vfill
+
+
+# Grundbegriffe
+\setstretch{1.6}
+Unabhängige Variable (UV)
+
+* Etwas, das variiert wird, um seine Auswirkung auf AVs zu untersuchen.
+
+
+Abhängige Variable (AV)
+
+* Etwas, das erfasst wird, um Auswirkungen der UVs zu untersuchen.
+
+
+Experimentelle Einheit (EE)
+
+* Etwas, das der Variation der UV ausgesetzt ist und an dem die AV bestimmt wird.
+
+
+Beispiele
+\small
+
+* Einfluss von Psychotherapieform (UV) auf Symptomreduktion (AV) bei Patient:innen (EE)
+* Einfluss von COVID-19-Impfstofftypen (UV) auf Antikörperlevel (AV) bei
+  Mäusen (EE)
+* Einfluss von Düngemitteln (UV) auf Getreidewachstum (AV) auf Versuchsäckern (EE)  
+
+
+# Grundbegriffe
+Diskrete Variablen
+
+Diskrete (kategoriale) Variablen sind Variablen, die nur eine endliche Anzahl
+an verschiedenen Werten annehmen und meist durch ganze Zahlen repräsentiert sind.
+\vspace{3mm}
+
+Kontinuierliche Variablen
+
+Kontinuierliche Variablen sind Variablen, die unendlich viele Werte annehmen
+können und meist durch die reellen Zahlen repräsentiert sind.
+\vspace{3mm}
+
+\resizebox{\linewidth}{!}{Die Einordnung einer Variablen als diskret oder
+kontinuierlich ist eine Modellierungsannahme}
+
+\center
+\begin{tabular}{ll}
+Geschlecht        & m/w vs. m/w/d vs. Kontinuum                       \\
+Alter             & Zeit als reelle Zahl vs. 20, 21, 22, ..., 100      \\
+Reaktionszeiten   & Zeit als reelle Zahl vs. floating-point numbers
+\end{tabular}
+
+
+# Grundbegriffe
+Studienklassifikation nach Bildung von Untersuchungsgruppen
+
+Randomisierte kontrollierte Studie (Experimentelle Studie)
+
+* Experimentelle Einheiten werden den Versuchsbedingungen zufällig zugeordnet
+* Beispiel: Online-Psychotherapie vs. Face-to-Face-Psychotherapie bei Depression
+
+\normalsize
+\vspace{1mm}
+Nicht-randomisierte kontrollierte Studie (Quasiexperimentelle Studie)
+
+* Untersuchung natürlich bzw. bereits bestehender Gruppen
+* Beispiel: Online-Psychotherapie bei Depression vs. Schizophrenie
+
+\normalsize
+\vspace{1mm}
+Analyse eines bestehenden Datensatzes (Nichtexperimentelle Studie)
+
+* Nicht-randomisierte, nicht kontrollierte Studie
+* Beobachtungsstudie ohne Intervention
+* Beispiel: Analyse von Paneldaten
+
+
+# Grundbegriffe
+Studiendesigns als strukturgebendes Hilfsmittel im wissenschaftlichen Prozess
+
+\center
+```{r,  echo = FALSE, out.width = "70%"}
+knitr::include_graphics("8-Abbildungen/pfm-8-studienideal.pdf")
+```
+
+\flushleft
+Studiendesigns sind eng mit Annahmen zur Datenanalyse verschränkt
+
+\small
+* Dieser Aspekt wird leider meistens übersehen und nicht diskutiert.
+* Studiendesigns können nicht unabhängig von Datenanalysen gedacht werden und umgekehrt.
+
+# Grundbegriffe
+Beispiel | Evaluation von Psychotherapieformen bei Depression
+\vspace{3mm}
+
+```{r, echo = FALSE, out.width = "100%"}
+knitr::include_graphics("8-Abbildungen/pfm-8-klinische-forschung.pdf")
+```
+
+# Grundbegriffe
+Beispiel | Evaluation von Psychotherapieformen bei Depression
+
+Beck Depressions-Inventar (BDI-II) zur Depressionsdiagnostik
+
+```{r, echo = FALSE, out.width = "100%"}
+knitr::include_graphics("8-Abbildungen/pfm-8-bdi.pdf")
+```
+
+# Grundbegriffe
+Beispiel | Evaluation von Psychotherapieformen bei Depression
+\vspace{2mm}
+
+```{r, echo = FALSE, out.width = "90%"}
+knitr::include_graphics("8-Abbildungen/pfm-8-messplan.pdf")
+```
+
+# Grundbegriffe
+\vspace{2mm}
+Beispiel | Evaluation von Psychotherapieformen bei Depression
+
+\footnotesize
+\setstretch{1}
+```{r,  echo = F}
+# seed
+set.seed(5)
+
+
+# Simulationsparameter
+n      = 12                         # Proband:innen pro Gruppe
+mu     = c(12, 8, 12, 10)           # \mu prä-Face-to-Face, post-Face-to-Face, prä-online, post-online
+sigsqr = 3
+
+# data simulation
+D = data.frame(1:(2*n),
+               c(rep("Face-to-Face",n), rep("Online", n)),
+               c(round(rnorm(n, mu[1], sqrt(sigsqr))), round(rnorm(n, mu[3], sqrt(sigsqr)))),
+               c(round(rnorm(n, mu[2], sqrt(sigsqr))), round(rnorm(n, mu[4], sqrt(sigsqr)))))
+D = cbind(D, D[,3] - D[,4])
+
+# table visualization
+knitr::kable(D,
+             col.names  = c("Proband:in", "Bedingung", "Prä-BDI", "Post-BDI", "BDI-Differenz"),
+             align      = "ccccc",
+             "pipe")
+```
+```{r, echo = F, eval = F}
+# Differenztabellenerzeugung
+knitr::kable(cbind(D[1:n,5], D[(n+1):(2*n),5]),
+             col.names  = c("Face-to-Face", "Online"),
+             align      = "cc",
+             "pipe")
+```
+
+
+# Grundbegriffe 
+\vspace{2mm}
+Beispiel | Evaluation von Psychotherapieformen bei Depression 
+
+\begin{minipage}{.3\linewidth}
+\includegraphics[scale=.9]{8-Abbildungen/pfm-8-bdi-differenzen.png}
+\end{minipage}
+\begin{minipage}{.7\linewidth}
+\setstretch{2}
+
+Unabhängige Variable
+
+$\,\bullet$ Therapieform mit Werten \textit{Face-to-Face} und \textit{Online}
+
+\vspace{2mm}
+
+Abhängige Variable
+
+$\,\bullet$ BDI-Differenzwert
+
+\vspace{2mm}
+
+Datenwertkodierung
+
+$\,\bullet$  $y_{ij} \mbox{ mit } i = 1,2 \mbox{ und } j = 1,...,12$ 
+
+$\,\bullet$ $i$: Therapiegruppe, $j$: Proband:in
+
+\end{minipage}
+\vfill
+
+#
+\vfill
+\setstretch{2.7}
+\large
+Grundbegriffe
+
+**Datenvariabilität**
+
+Gütekriterien
+
+Kausalität
+
+Selbstkontrollfragen
+
+\vfill
+
+
+# Datenvariabilität
+\setstretch{2}
+Datenvariabilität
+
+\small
+* Die Werte der AV unterscheiden sich im Allgemeinen zwischen experimentellen Einheiten.
+* Diese Schwankungen der AV-Werte bezeichnet man als *Datenvariabilität*.
+* Ziel jeder Datenanalyse ist die Erklärung von Datenvariabilität durch Zerlegung.
+* Im Folgenden betrachten wir die Zerlegung von Datenvariabilität zunächst intuitiv-generell.
+
+\normalsize 
+Datenvariabilität und Allgemeines Lineares Modell
+
+\small
+* Eine spezielle Art der Quantifizierung von Datenvariabilität ist die Stichprobenvarianz.
+* Einen additiven Zugang zur Dekomposition von Datenvariabilität bietet das ALM.
+* Den folgenden Überlegungen entspricht datenanalytisch insbesondere die Kovarianzanalyse.
+
+# Datenvariabilität
+Gesamtvariabilität = Primärvariabilität + Fehlervariabilität
+
+\vspace{2mm}
+
+\small
+Primärvariabilität
+
+Systematische Veränderung der AV, die allein auf Variation der UV zurückzuführen ist.
+
+
+\vspace{2mm}
+\normalsize
+Fehlervariabilität = Sekundärvariabilität + Zufallsfehler
+
+\vspace{2mm}
+\small 
+Sekundärvariabilität
+
+Systematische Veränderung der AV, die auf die Wirkung von unkontrollierten
+Störvariablen, nicht aber auf die Variation der UV, zurückzuführen ist.
+
+\vspace{2mm}
+Zufallsfehler
+
+Unsystematische Veränderung der AV, die weder auf die Variation der UV noch
+auf den Einfluss von Störvariablen zurückzuführen ist.
+
+\footnotesize
+\flushright
+@reiss2012
+
+
+# Datenvariabilität
+\vfill
+```{r, echo = FALSE, out.width = "90%"}
+knitr::include_graphics("8-Abbildungen/pfm-8-variabilitätsquellen.pdf")
+```
+
+\footnotesize
+\flushright
+@reiss2012
+\vfill
+
+# Datenvariabilität
+\footnotesize
+\vspace{2mm}
+\begin{theorem}[Quadratsummenzerlegung]
+\justifying
+\normalfont
+Für $i = 1,\ldots,p$ und $j = 1,\ldots,m$ bezeichne $y_{ij}$ den $j$-ten
+Messwert der $i$-ten Stichprobengruppe. \mbox{Der Gesamtstichprobenumfang}
+sei $n = pm$. \mbox{Weiterhin bezeichnen}
+\begin{equation}
+\bar{y} := \frac{1}{n}\sum_{i=1}^p\sum_{j=1}^{m} y_{ij}
+\mbox{ und }
+\bar{y}_i := \frac{1}{m}\sum_{j=1}^{m} y_{ij}
+\end{equation}
+den \textit{Gesamtmittelwert (grand mean)} bzw. das $i$te Stichprobenmittel.
+Schließlich seien
+\vspace{2mm}
+\begin{table}
+\begin{center}
+\begin{tabular}{ll}
+$\mbox{SQT} := \sum_{i = 1}^p \sum_{j = 1}^{m} (y_{ij} - \bar{y})^2$
+& die \textit{Summe der Quadrate der totalen Abweichungen }
+\\
+\\
+$\mbox{SQE} := \sum_{i = 1}^p m(\bar{y}_i - \bar{y})^2$
+& die \textit{Summe der Quadrate der durch die Gruppen erklärten Abweichungen}
+\\
+\\
+$\mbox{SQR} := \sum_{i=1}^p \sum_{j = 1}^{m}(y_{ij} - \bar{y}_i)^2$
+& die \textit{Summe der Quadrate der Residuen}
+\end{tabular}
+\end{center}
+\end{table}
+\vspace{2mm}
+Dann gilt
+\begin{equation}
+\mbox{SQT} = \mbox{SQE} + \mbox{SQR}.
+\end{equation}
+\end{theorem}
+\vspace{-2mm}
+
+\footnotesize
+* Quantitative Entsprechung des obigen Schemas in der einfaktoriellen
+  Varianzanalyse
+* SQT quantifiziert die Gesamtvariabilität
+* SQE quantifiziert die Variabilität zwischen den Gruppen
+* SQR quantifiziert die Variabilität innerhalb der Gruppen
+* Die systematische Behandlung von Sekundärvariabilität ist Thema der
+  Kovarianzanalyse
+
+
+# Datenvariabilität
+\vfill
+```{r, echo = FALSE, out.width = "100%", fig.align = "center"}
+knitr::include_graphics("8-Abbildungen/pfm-8-variabilität-und-generativität.pdf")
+```
+
+#
+\vfill
+\setstretch{2.7}
+\large
+Grundbegriffe
+
+Datenvariabilität
+
+**Gütekriterien**
+
+Kausalität
+
+Selbstkontrollfragen
+
+\vfill
+
+
+# Gütekriterien
+Allgemeine Merkmale guten Studiendesigns 
+\setstretch{1.5}
+
+\small 
+Vorhandensein einer *kausaltheoretischen* Hypothese vor Versuchsbeginn 
+
+* Klarer Fokus auf einen Mechanismus
+* Ausrichtung des Studiendesigns auf einen Hypothesentest
+* Typisch für bereits gut erschlossene Gegenstandsbereiche
+
+Manipulierbarkeit der unabhängigen Variablen
+
+* Explizite Formulierung des untersuchten Konstrukts
+* Explizite Operationalisierung des untersuchten Konstrukts
+* Typisch für bereits gut erschlossene Gegenstandsbereiche
+
+Kontrollierbarkeit aller übrigen Versuchsbedingungen 
+
+* Ausschalten von erwarteten Störgrößen
+* Kontrolle von Sekundärvariabilität, Minimierung des Zufallsfehlers
+* Typisch für bereits gut erschlossene Gegenstandsbereiche
+
+\footnotesize
+\flushright
+@reiss2012
+
+# Gütekriterien
+Allgemeine Gütekriterien empirischer Untersuchungen
+
+\small
+Objektivität
+
+* Ausmaß der Unabhängigkeit des Untersuchungsergebnisses vom Untersuchenden
+
+Reliabilität
+
+* Reproduzierbarkeit des Untersuchungsergebnisses bei Wiederholung
+
+Validität
+
+* \resizebox{\linewidth}{!}{Korrespondenz zwischen dem, was untersucht werden
+  soll, und dem, was tatsächlich untersucht wird}
+* Genauigkeit einer Untersuchung, das zu messen, was sie messen soll
+* Ausmaß der Angemessenheit von Schlussfolgerungen aus der Untersuchung
+
+
+# Gütekriterien
+Studienvalidität und Konfundierung
+
+\small
+Interne Validität
+
+* Eine Untersuchung heißt *intern valide*, wenn Veränderungen in den abhängigen
+Variablen eindeutig auf den Einfluss der unabhängigen Variablen zurückzuführen sind.
+Interne Validität liegt also dann vor, wenn das Ergebnis einer Untersuchung
+eindeutig interpretierbar ist. Die interne Validität sinkt mit der Anzahl plausibler
+Alternativerklärungen für das erhaltene Ergebnis. 
+
+Externe Validität
+
+* Eine Untersuchung heißt *extern valide*, wenn das in einer Stichprobenuntersuchung
+gefundene Ergebnis auf andere Personen, Situationen oder Zeitpunkte generalisiert
+werden kann. Man spricht auch von *inferenzstatistischer Validität*.  
+
+Konfundierung
+
+* Eine Studie heißt *konfundiert*, wenn ein beobachteter Zusammenhang 
+durch eine zusätzliche, nicht kontrollierte Einflussgröße verzerrt ist, sodass 
+die tatsächliche Ursache nicht eindeutig bestimmt werden kann. Konfundierende
+Variablen mindern die Studienvalidität.
+
+\footnotesize
+\flushright
+nach @reiss2012
+
+
+# Gütekriterien
+Mögliche Konfundierungen der internen Validität
+\setstretch{1.6}
+\small
+
+Zeit
+
+* Effekte hängen von studienexternen zwischenzeitlichen Ereignissen ab
+
+Instrumentierung
+
+* Effekte hängen von Änderungen der Messgeräte im Studienverlauf ab
+
+Interaktion
+
+* Effekte hängen davon ab, welchen anderen Studienteilen die Proband:innen
+  ausgesetzt waren
+
+Studienleiter:inneneffekte
+
+* Effekte hängen von der Person ab, die die Studie leitet
+
+
+# Gütekriterien
+Mögliche Konfundierungen der externen Validität
+\setstretch{1.6}
+\small
+
+Stichprobeneffekte
+
+* Effekte gelten nur für die spezifische vorliegende Stichprobe
+
+Treatmenteffekte
+
+* Effekte gelten nur für die spezifische Variation der unabhängigen Variablen
+
+Outcomeeffekte
+
+* Effekte gelten nur für die spezifische Variation der abhängigen Variablen
+
+Kontexteffekte
+
+* Effekte gelten nur für den spezifischen Studienkontext
+
+# Gütekriterien
+\setstretch{1.8}
+Laborstudie
+
+* Studie in einer hoch kontrollierbaren Umgebung
+* Kontrolle von Störvariablen ideal möglich
+* Generalisierung auf alltägliche Erfahrungswelt schwierig
+
+\flushright
+\normalsize
+$\Rightarrow$ Interne Validität eher hoch, externe Validität eher niedrig
+
+\flushleft
+Feldstudie
+
+* Untersuchung in natürlicher Umgebung
+* Kontrolle von Störvariablen nur eingeschränkt möglich
+* Generalisierung auf alltägliche Erfahrungswelt eher möglich
+
+\normalsize
+\flushright
+$\Rightarrow$ Interne Validität eher niedrig, externe Validität eher hoch
+
+
+
+#
+\vfill
+\setstretch{2.7}
+\large
+Grundbegriffe
+
+Datenvariabilität 
+
+Gütekriterien
+
+**Kausalität**
+
+Selbstkontrollfragen
+
+\vfill
+
+
+# Kausalität
+\setstretch{2.2}
+Generelles Ziel empirischer Studien ist das Aufklären von Kausalzusammenhängen
+
+\small
+* Man möchte wissen, welche Variablen Änderungen in anderen Variablen verursachen.
+* Beobachtete Zusammenhänge zwischen Variablen sollen nicht inzidentell, sondern kausal sein.
+* Man interveniert, um kausal wirksam zu sein.
+
+\normalsize
+Nur 
+
+* Was heißt eigentlich kausal wirksam?
+* Was ist Kausalität? 
+* Wie kann man Kausalität messen, folgern oder modellieren?
+
+
+# Kausalität
+
+\vfill
+Ausgewählte philosophische Positionen
+\center
+\vspace{2mm}
+```{r, echo = FALSE, out.width = "55%"}
+knitr::include_graphics("8-Abbildungen/pfm-8-hume-woodward-mumford.png")
+```
+\vspace{3mm}
+\small
+David Hume (1711-1776), Stephen Mumford (1965-), James Woodward (1946-)
+\vfill
+
+
+# Kausalität
+Humes empirischer Skeptizismus
+
+\small 
+Empirisch zugängliche Aspekte von Ursache X und Wirkung Y
+
+* X und Y treten nahe beieinander auf (räumlich-zeitliche Kontiguität)
+* X geht Y zeitlich voraus (zeitliche Priorität)
+* Y folgt regelmäßig auf X (konstante Konjunktion)
+
+In keinem einzelnen Fall können wir mehr beobachten als die Abfolge zweier Ereignisse.
+
+$\Rightarrow$ Es gibt keine empirisch wahrnehmbare kausale Kraft.
+
+$\Rightarrow$ Kausalität ist kein Merkmal der Welt, sondern ein Merkmal unserer Beschreibung bzw. Erwartung.
+
+Also folgt
+
+* Kausalität entspricht einem subjektiven Gefühl der Erwartungssicherheit 
+* Kausalität ist eine Projektion mentaler Regularität auf die zukünftige Welt 
+* Kausalität ist ein epistemisches, kein metaphysisch-ontologisches Konzept
+
+\footnotesize
+\flushright
+@hume1739
+
+
+# Kausalität
+Mumfords Dispositionismus 
+
+\small
+
+Antihumeanistische Position zur wissenschaftlichen Kausalität
+
+Kernthese
+
+* Kausalität beruht auf den real existierenden intrinsischen Eigenschaften von
+  Dingen, die sie dazu befähigen, unter bestimmten Bedingungen bestimmte
+  Wirkungen hervorzubringen. Ereignisse sind kausal verbunden, weil Objekte
+  über reale kausale Potenziale verfügen, nicht weil sie regelmäßig gemeinsam
+  auftreten.
+
+Zentrale Begriffe
+
+* Dispositionen: Eigenschaften, die eine charakteristische Reaktionsweise implizieren
+* Manifestation: Realisierung einer Disposition unter geeigneten Auslösebedingungen
+* Potenzen: Ontologisch grundlegende Träger kausaler Wirksamkeit
+
+Naturgesetze werden nicht als Regularitäten verstanden, sondern als Ableitungen
+aus den Dispositionen der Entitäten selbst. Naturgesetze beschreiben, was
+Dispositionen typischerweise bewirken.
+
+\footnotesize
+\flushright
+@mumford2011
+
+
+# Kausalität
+\vspace{2mm}
+\setstretch{1.2}
+Woodwards Interventionismus
+\small
+
+Definition von Kausalbeziehungen über die Rolle von Interventionen und Manipulierbarkeit
+
+Kernthese
+\vspace{-2mm}
+
+* X ist eine Ursache von Y, wenn und nur wenn es mögliche Interventionen auf X gibt, 
+durch die sich Y systematisch verändert. Kausalität wird über invariante 
+Abhängigkeiten unter Interventionen bestimmt. Kausalbeziehungen sind keine 
+metaphysischen Verbindungen, sondern stabile, nutzbare Strukturen, die erklären, 
+was passieren würde, wenn man gezielt eingreift.
+\vspace{-1mm}
+
+Antihumeanismus und Antidispositionismus
+\vspace{-2mm}
+
+* Nur interventionsstabile Korrelationen verdienen kausalen Status.
+* Vermeidung ontologischer Festlegungen auf Kräfte, Dispositionen oder Notwendigkeiten. 
+* Kausalität als Werkzeug wissenschaftlicher Praxis, nicht fundamentale Eigenschaft der Welt.
+\vspace{-1mm}
+
+Bedeutung für die Wissenschaftstheorie
+\vspace{-2mm}
+
+* Eine gute Erklärung zeigt, wie sich das Explanandum unter Interventionen verändern würde.
+* Der Interventionismus liefert klare Kriterien für Randomisierung, Kontrolle und Manipulation.
+\vspace{-1mm}
+
+Kritik
+\vspace{-2mm}
+
+* Zirkularität, da Interventionen selbst kausal charakterisiert sind.
+* Problemfälle wie unmanipulierbare kosmologische Anfangsbedingungen oder Naturkonstanten.
+* Die genaue Rolle probabilistischer Kausalbeziehungen ist weiterhin Gegenstand der Debatte.
+
+
+\flushright
+\footnotesize
+@woodward2005
+
+#
+\vfill
+\setstretch{2.7}
+\large
+Grundbegriffe
+
+Datenvariabilität 
+
+Gütekriterien
+
+Kausalität
+
+**Selbstkontrollfragen**
+\vfill
+
+
+# Selbstkontrollfragen
+\footnotesize
+\setstretch{1.8}
+
+1. Definieren Sie den Begriff der empirischen Studie.
+1. Definieren Sie die Begriffe der unabhängigen und abhängigen Variablen.
+1. Definieren Sie den Begriff der experimentellen Einheit.
+1. Definieren Sie den Begriff des Studiendesigns nach @reiss2012.
+1. Definieren Sie den Begriff der randomisierten kontrollierten Studie.
+1. Definieren Sie den Begriff der nicht-randomisierten kontrollierten Studie.
+1. Erläutern Sie das Prinzip der Datenvariabilitätszerlegung.
+1. Nennen und erläutern Sie drei allgemeine Gütekriterien empirischer Studien.
+1. Erläutern Sie die Begriffe der internen und externen Validität.
+1. Nennen und erläutern Sie vier mögliche Konfundierungen der internen Validität.
+1. Nennen und erläutern Sie vier mögliche Konfundierungen der externen Validität.
+1. Erläutern Sie die Unterschiede zwischen Laborstudien und Feldstudien.
+1. Erläutern Sie Humes empirischen Skeptizismus.
+1. Erläutern Sie Mumfords Dispositionismus.
+1. Erläutern Sie Woodwards Interventionismus.
+
+# Referenzen
+\footnotesize
+\setstretch{1.1}
+\hyphenpenalty=10000

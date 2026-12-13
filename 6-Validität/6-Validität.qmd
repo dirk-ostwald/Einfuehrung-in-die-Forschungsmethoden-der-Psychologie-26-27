@@ -54,9 +54,9 @@ Kriterienvalidität
 
 Konstruktvalidität
 
-Argumentatorische Validität
-
 Kausale Validität
+
+Argumentatorische Validität
 
 Selbstkontrollfragen
 \vfill
@@ -73,9 +73,9 @@ Kriterienvalidität
 
 Konstruktvalidität
 
-Argumentatorische Validität
-
 Kausale Validität
+
+Argumentatorische Validität
 
 Selbstkontrollfragen
 \vfill
@@ -169,9 +169,9 @@ Kriterienvalidität
 
 Konstruktvalidität
 
-Argumentatorische Validität
-
 Kausale Validität
+
+Argumentatorische Validität
 
 Selbstkontrollfragen
 \vfill
@@ -236,9 +236,9 @@ Inhaltsvalidität
 
 Konstruktvalidität
 
-Argumentatorische Validität
-
 Kausale Validität
+
+Argumentatorische Validität
 
 Selbstkontrollfragen
 \vfill
@@ -300,9 +300,9 @@ Kriterienvalidität
 
 **Konstruktvalidität**
 
-Argumentatorische Validität
-
 Kausale Validität
+
+Argumentatorische Validität
 
 Selbstkontrollfragen
 \vfill
@@ -500,8 +500,8 @@ Weitere Ausarbeitung der Konstruktvalidität mit datenanalytischen Vorschlägen
 Konvergente Validität
 
 \small
-* Konvergenz von Messungen der gleichen Eigenschaft durch verschiedene
-  Messinstrumente
+* Übereinstimmung von Messungen derselben Eigenschaft mit unterschiedlichen
+  Messmethoden
 * Wenn Test X Extraversion als Selbstbericht misst, sollte Test X mit
   Fremdeinschätzung korrelieren
 
@@ -509,8 +509,8 @@ Konvergente Validität
 Divergierende (diskriminante) Validität
 
 \small
-* Divergenz von Messungen von verschiedenen Eigenschaften durch ähnliche
-  Messinstrumente
+* Unterscheidbarkeit von Messungen verschiedener Eigenschaften mit derselben
+  Messmethode
 * Wenn Test X Extraversion und Test Y Dominanz misst, sollten X und Y nicht
   stark korrelieren.
 
@@ -528,75 +528,44 @@ knitr::include_graphics("6-Abbildungen/pfm-6-campbell-fiske.pdf")
 ```
 
 \small
-$\Rightarrow$ Analyse der Korrelationsstruktur mehrerer Fragebögen für
-verschiedene Konstrukte
+$\Rightarrow$ Analyse der Korrelationsstruktur von Messungen verschiedener
+Konstrukte (*traits*) mit verschiedenen Messmethoden (*methods*)
 
-#
-\vfill
-\large
-\setstretch{2.1}
-Einordnung
+# Konstruktvalidität
 
-Inhaltsvalidität
-
-Kriterienvalidität
-
-Konstruktvalidität
-
-**Argumentatorische Validität**
-
-Kausale Validität
-
-Selbstkontrollfragen
-\vfill
-
-# Argumentatorische Validität
-Messick (1993) Foundations of validity 
-
-\small
-* Verschiedene Formen von Validität als verschiedene Formen der Evidenz für einen Test.
-* Validität eines Tests als evidenzbasierte epistemische Aussage einer Wissenschaftscommunity.
-* Validierung von Tests sollte die Konsequenzen und den Gebrauch von Tests berücksichtigen.
-* Einflussreiche Validitätskonzeption im Bereich der Bildungsforschung. 
-
-\vspace{2mm}
-
-Beispiel
-
-* Wenn Schultests als Grundlage für die Beschäftigung von Lehrer:innen dienen, sollte nicht
-  nur gezeigt werden, dass sie das Wissen und die Fähigkeiten von Schüler:innen messen, sondern
-  auch, dass die auf ihnen basierenden Entscheidungen hinsichtlich der
-  Lehrkräfte die gewünschten
-  positiven Effekte haben und keine unerwarteten negativen Effekte.
-
-# Argumentatorische Validität
-Kane (1992) An argument-based approach to validity 
-
-\small
-* Testvalidierung als Argumentkonstruktion zur Verteidigung eines Tests für einen Zweck.
-* Pragmatische, kontext- und publikumsabhängige Konzeption der Validität.
-* Fokus auf der Funktion eines Tests für einen Zweck, nicht der Messung einer Eigenschaft. 
-
-AERA, APA, NCME (2014) Standards for Educational and Psychological Testing 
+Multitrait-Multimethod-Matrix nach @campbell1959
 
 \footnotesize
+* Das Beispiel auf der vorherigen Folie umfasst drei Konstrukte $A$, $B$ und
+  $C$ (*traits*, hier also Persönlichkeitseigenschaften) und drei Messmethoden
+  (*methods*) $1$, $2$ und $3$ zu ihrer Erfassung, z.B. Selbstauskunft,
+  Fremdeinschätzung und Verhaltensbeobachtung. $X_i$ bezeichnet die Erfassung
+  des Konstrukts $X$ mit Methode $i$. Es ergeben sich insgesamt neun
+  Kombinationen von Konstrukt und Messmethode. Die Matrixeinträge zeigen die
+  Korrelationen hypothetischer Messungen untereinander. Die eingeklammerten
+  Einträge auf der Hauptdiagonalen geben die *Reliabilitäten* der jeweiligen
+  Messungen an.
 
-"Validity refers to the degree to which evidence and theory support the 
-interpretations of test scores for proposed uses of tests. Validity is, therefore, 
-the most fundamental consideration in developing tests and evaluating tests. 
-The process of validation involves accumulating relevant evidence to provide a 
-sound scientific basis for the proposed score interpretations. It is the 
-interpretations of test scores for proposed uses that are evaluated, not the 
-test itself. When test scores are interpreted in more than one way (e.g., both to 
-describe a test taker’s current level of the attribute being measured and to 
-make a prediction about a future outcome), each intended interpretation must 
-be validated. Statements about validity should refer to particular interpretations 
-for specified uses. It is incorrect to use the unqualified phrase 
-“the validity of the test.”"
+* Konvergente Validität zeigt sich in hohen Korrelationen zwischen Messungen
+  derselben Eigenschaft mit unterschiedlichen Methoden. Beispielsweise
+  korrelieren $A_1$ und $A_2$ mit $.57$, $A_1$ und $A_3$ mit $.56$ sowie $A_2$
+  und $A_3$ mit $.67$. Diese Korrelationen sprechen dafür, dass alle drei
+  Methoden das Konstrukt $A$ erfassen. Für ihre Einordnung ist allerdings auch
+  entscheidend, wie stark die Messungen mit Messungen anderer Eigenschaften
+  korrelieren.
 
-\small
-$\Rightarrow$ Tests als Messinstrumente nur eine der möglichen Funktionen von Tests.
+* Divergierende Validität zeigt sich darin, dass die Korrelationen derselben
+  Eigenschaft über verschiedene Methoden hinweg höher ausfallen als die
+  entsprechenden Korrelationen mit anderen Eigenschaften. Die gestrichelt
+  umrandeten Dreiecke enthalten Korrelationen verschiedener Eigenschaften bei
+  unterschiedlichen Methoden, die durchgezogen umrandeten Dreiecke solche bei
+  derselben Methode.
 
+* Beispielsweise ist die Korrelation zwischen $A_1$ und $A_2$ von $.57$ höher
+  als die Korrelationen zwischen $A_1$ und $B_2$ von $.22$ sowie zwischen $A_1$
+  und $C_2$ von $.11$. Dies spricht dafür, dass die beiden Messungen von $A$
+  ein gemeinsames Konstrukt erfassen, das sich von den Konstrukten $B$ und $C$
+  unterscheiden lässt.
 
 #
 \vfill
@@ -610,9 +579,9 @@ Kriterienvalidität
 
 Konstruktvalidität
 
-Argumentatorische Validität
-
 **Kausale Validität**
+
+Argumentatorische Validität
 
 Selbstkontrollfragen
 \vfill
@@ -744,9 +713,76 @@ Kriterienvalidität
 
 Konstruktvalidität
 
-Argumentatorische Validität
+Kausale Validität
+
+**Argumentatorische Validität**
+
+Selbstkontrollfragen
+\vfill
+
+# Argumentatorische Validität
+Messick (1993) Foundations of validity 
+
+\small
+* Verschiedene Formen von Validität als verschiedene Formen der Evidenz für einen Test.
+* Validität eines Tests als evidenzbasierte epistemische Aussage einer Wissenschaftscommunity.
+* Validierung von Tests sollte die Konsequenzen und den Gebrauch von Tests berücksichtigen.
+* Einflussreiche Validitätskonzeption im Bereich der Bildungsforschung. 
+
+\vspace{2mm}
+
+Beispiel
+
+* Wenn Schultests als Grundlage für die Beschäftigung von Lehrer:innen dienen, sollte nicht
+  nur gezeigt werden, dass sie das Wissen und die Fähigkeiten von Schüler:innen messen, sondern
+  auch, dass die auf ihnen basierenden Entscheidungen hinsichtlich der
+  Lehrkräfte die gewünschten
+  positiven Effekte haben und keine unerwarteten negativen Effekte.
+
+# Argumentatorische Validität
+Kane (1992) An argument-based approach to validity 
+
+\small
+* Testvalidierung als Argumentkonstruktion zur Verteidigung eines Tests für einen Zweck.
+* Pragmatische, kontext- und publikumsabhängige Konzeption der Validität.
+* Fokus auf der Funktion eines Tests für einen Zweck, nicht der Messung einer Eigenschaft. 
+
+AERA, APA, NCME (2014) Standards for Educational and Psychological Testing 
+
+\footnotesize
+
+"Validity refers to the degree to which evidence and theory support the 
+interpretations of test scores for proposed uses of tests. Validity is, therefore, 
+the most fundamental consideration in developing tests and evaluating tests. 
+The process of validation involves accumulating relevant evidence to provide a 
+sound scientific basis for the proposed score interpretations. It is the 
+interpretations of test scores for proposed uses that are evaluated, not the 
+test itself. When test scores are interpreted in more than one way (e.g., both to 
+describe a test taker’s current level of the attribute being measured and to 
+make a prediction about a future outcome), each intended interpretation must 
+be validated. Statements about validity should refer to particular interpretations 
+for specified uses. It is incorrect to use the unqualified phrase 
+“the validity of the test.”"
+
+\small
+$\Rightarrow$ Tests als Messinstrumente nur eine der möglichen Funktionen von Tests.
+
+
+#
+\vfill
+\large
+\setstretch{2.1}
+Einordnung
+
+Inhaltsvalidität
+
+Kriterienvalidität
+
+Konstruktvalidität
 
 Kausale Validität
+
+Argumentatorische Validität
 
 **Selbstkontrollfragen**
 \vfill
@@ -764,12 +800,12 @@ Kausale Validität
 1. Nennen Sie drei Schritte zur Konstruktvalidierung nach @cronbach1955.
 1. Erläutern Sie die Begriffe der konvergenten und divergierenden Validität
    nach @campbell1959.
-1. Erläutern Sie den Begriff der argumentatorischen Validität nach @messick1993
-   und @kane1992.
 1. Erläutern Sie die Unterscheidung zwischen Konzept und Referent
    nach @maraun2012.
 1. Erläutern Sie den Begriff der kausalen Validität nach @borsboom2004.
 1. Erläutern Sie die metaphysischen Annahmen der kausalen Validitätskonzeption.
+1. Erläutern Sie den Begriff der argumentatorischen Validität nach @messick1993
+   und @kane1992.
 
 # Referenzen  
 \footnotesize  
